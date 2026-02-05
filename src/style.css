@@ -1,0 +1,24 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#111;
+  color:white;
+}
+
+.container{
+  text-align:center;
+}
+
+.movie-card{
+  background:#222;
+  padding:10px;
+  margin:10px;
+  border-radius:10px;
+  display:inline-block;
+  width:200px;
+}
+
+.movie-card img{
+  width:100%;
+  border-radius:10px;
+}
